@@ -1,0 +1,45 @@
+# Server and hosting files
+access-logs/
+etc/
+logs/
+lscache/
+mail/
+perl5/
+public_ftp/
+softaculous_backups/
+ssl/
+tmp/
+www/
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+.cache/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Node modules (if you add any)
+node_modules/
+
+# Optional: Large files or backups
+*.zip
+*.tar.gz
+*.log
+*.gz
+
